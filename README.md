@@ -1,7 +1,8 @@
 <h1 align="center">Merhaba, ben Yavuz 👋</h1>
 
 <p align="center">
-  <b>Backend ağırlıklı Full-Stack Developer</b> · Yeni mezun · Ankara, Türkiye
+  <b>Yavuz Selim Canpolat</b><br>
+  Backend ağırlıklı Full-Stack Developer · Yeni mezun · Ankara, Türkiye
 </p>
 
 <p align="center">
@@ -56,6 +57,7 @@ finansal hassasiyet (bcmath) · full-text arama · gerçek-zamanlılık (WebSock
 
 ## 📫 İletişim
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yavuz%20Selim%20Canpolat-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yavuz-selim-canpolat-/)
 [![Email](https://img.shields.io/badge/Email-yavuz7500@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:yavuz7500@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-yavuzscnplt-181717?style=flat&logo=github&logoColor=white)](https://github.com/yavuzscnplt)
 
